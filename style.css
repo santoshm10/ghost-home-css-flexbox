@@ -1,0 +1,74 @@
+.header{
+    background: black;
+    color: white;
+    font-family: sans-serif;
+}
+
+.nav{
+    display: flex;
+    justify-content: space-between;
+    
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+ul{
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+    padding-inline-start: 0px;
+}
+
+.nav-subscibe{
+    border: 1px solid white;
+    border-radius: 5px;
+    padding: 4px;
+}
+
+.hero-img{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 7rem;
+}
+
+.welcome-post{
+    display: flex;
+    font-family: sans-serif;
+    gap: 1rem;
+    padding: 2rem 4rem;
+}
+.post-texts{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.post-ghost{
+    display: flex;
+    gap: 1rem;
+}
+
+hr{
+    width: 95%;
+    color: gray;
+}
+
+.post-cards-section{
+    display: flex;
+    font-family: sans-serif;
+    gap: 2rem;
+    padding: 2rem 4rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.post-cards{
+    display: flex;
+    flex-direction: column;
+    width: 350px;
+    font-family: sans-serif;
+    gap: 1rem;
+}
